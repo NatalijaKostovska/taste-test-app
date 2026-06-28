@@ -41,3 +41,8 @@ npx skills add https://github.com/Leonxlnx/taste-skill --skill "redesign-existin
 ```bash
 npm run build
 ```
+
+
+<img width="1465" height="747" alt="image" src="https://github.com/user-attachments/assets/c14bd8c6-f63a-4adb-ac0d-1db8d2880b86" />
+<img width="1465" height="747" alt="image" src="https://github.com/user-attachments/assets/ccee5097-f8a6-4913-af4c-c6888190d44c" />
+
